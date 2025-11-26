@@ -1,0 +1,252 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Natanael Russo",
+    "label": "Platform Engineer | Software Architect | DevOps Engineer | Full-stack Developer",
+    "email": "natanaelrusso18@hotmail.com",
+    "phone": "+54 223 449 7220",
+    "url": "https://www.linkedin.com/in/nathan-m-russo/",
+    "summary": "Platform Engineer y Software Architect con 9+ años de experiencia diseñando arquitecturas cloud-native y microservicios avanzados. Especializado en prácticas DevOps, clean architecture y liderazgo de equipos de desarrollo. Historial comprobado de reducir tiempos de deployment en 92%, reducir costos de infraestructura y mentorar 100+ developers. Creador de boilerplates open-source de Node.js que promueven hexagonal architecture y principios DDD.",
+    "location": {
+      "city": "Buenos Aires",
+      "region": "Buenos Aires",
+      "postalCode": "1414",
+      "countryCode": "AR"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "nathan-m-russo",
+        "url": "https://www.linkedin.com/in/nathan-m-russo/"
+      },
+      {
+        "network": "GitHub",
+        "username": "Murzbul",
+        "url": "https://github.com/Murzbul"
+      }
+    ]
+  },
+
+  "work": [
+    {
+      "name": "DBAccess",
+      "location": "Miami, FL (remoto)",
+      "position": "DevOps Engineer en DBAccess",
+      "startDate": "2023-11-01",
+      "summary": "Automatización de infraestructura y confiabilidad de plataforma para clientes fintech en GCP.",
+      "highlights": [
+        "Reduje tiempo de deployment de 3h a 15min (92% de mejora) usando Terraform, Helm y ArgoCD",
+        "Reduje pipeline de testing de 35min a 9min (74% más rápido CI/CD) y optimicé GitHub Actions",
+        "Reduje costos de infraestructura en $700/mes y aumenté uptime de 79% a 99%",
+        "Optimicé imágenes Docker (700MB→112MB) mejorando velocidad de build y reduciendo costos en el Artifact Registry",
+        "Solucioné memory leaks de Redis mediante refactoring de API, eliminando reinicios de pods y mejorando performance de ventas con reducción de tickets de soporte",
+        "Previne ataques de dominios externos usando filtrado IP de Cloud Armor"
+      ],
+      "keywords": ["DevOps", "Clean Coding", "Kubernetes", "Google Cloud", "RxJS", "Terraform", "Redis", "GitHub Actions"]
+    },
+    {
+      "name": "DigiChanges",
+      "location": "Buenos Aires, AR (Remoto)",
+      "position": "Co-Founder & Software Architect en DigiChanges",
+      "startDate": "2019-12-01",
+      "endDate": "2023-11-01",
+      "summary": "Co-fundé empresa de desarrollo de software especializada en plataformas web y soluciones de arquitectura limpia para startups y PyMEs.",
+      "highlights": [
+        "Lideré 15 proyectos con equipo de desarrollo de 7 personas",
+        "Entregué proyecto final de $50k usando Node.js, MongoDB y DigitalOcean",
+        "Establecí estándares de arquitectura limpia y prácticas DevOps en todos los proyectos"
+      ],
+      "keywords": ["DevOps", "Clean Coding", "Apache", "RxJS", "Clean Architecture", "Apollo GraphQL", "Node.js", "Redis"]
+    },
+    {
+      "name": "Coderhouse",
+      "location": "Buenos Aires, AR",
+      "position": "Backend Programming Instructor en Coderhouse",
+      "startDate": "2022-09-01",
+      "endDate": "2023-11-01",
+      "summary": "Enseñé mejores prácticas de Node.js y mentoré 100+ estudiantes en diseño de APIs, testing y código limpio.",
+      "highlights": [
+        "Creé 30h de contenido de Node.js a través de 7 cursos de desarrollo backend",
+        "Rediseñé currícula basada en código limpio y principios de desarrollo moderno",
+        "Recibí calificación promedio de estudiantes de 4.8/5"
+      ],
+      "keywords": ["Clean Coding", "MongoDB", "OOP", "Node.js", "Scrum", "Redis"]
+    },
+    {
+      "name": "Freelance / Independent",
+      "location": "Buenos Aires, AR",
+      "position": "Full-stack Engineer & Software Architect",
+      "startDate": "2012-06-01",
+      "endDate": "2023-11-01",
+      "summary": "Diseñé y entregué plataformas web y boilerplates para startups y PyMEs.",
+      "highlights": [
+        "Desarrollé boilerplates open-source: Next Experience, Nest Experience, Node Experience",
+        "Lideré equipos pequeños en adopción de Clean Architecture",
+        "Construí sitio web X-28 y app de mensajería Chatgost v2"
+      ],
+      "keywords": ["Next.js", "NestJS", "Node.js", "TypeScript", "PostgreSQL"]
+    },
+    {
+      "name": "Lithium Software / Kavak (contrato)",
+      "location": "Uruguay (Remoto)",
+      "position": "Sr. Backend Engineer (Node.js) en Lithium Software / Kavak",
+      "startDate": "2020-11-01",
+      "endDate": "2021-07-01",
+      "summary": "Rediseño de APIs y automatización de QA para marketplace de venta de autos.",
+      "highlights": [
+        "Implementé prácticas de desarrollo guiado por pruebas y nuevas features"
+      ],
+      "keywords": ["TDD", "Apollo GraphQL", "PostgreSQL", "Node.js", "Redis"]
+    },
+    {
+      "name": "Biactiva",
+      "location": "Buenos Aires, AR",
+      "position": "Ssr. Backend Engineer (Node.js) en Biactiva",
+      "startDate": "2020-03-01",
+      "endDate": "2020-07-01",
+      "summary": "Integré Oracle Commerce Cloud con e-commerce de DirecTV.",
+      "keywords": ["Database Design", "Redis"]
+    },
+    {
+      "name": "Digbang",
+      "location": "Buenos Aires, AR",
+      "position": "Ssr. PHP Developer en Digbang",
+      "startDate": "2019-10-01",
+      "endDate": "2020-03-01",
+      "summary": "Desarrollé solución blockchain SmartTrust en mainnet de Ethereum.",
+      "keywords": ["Blockchain", "PHP", "Hexagonal Architecture", "PostgreSQL", "Clean Code"]
+    },
+    {
+      "name": "Global Task, LLC.",
+      "location": "Buenos Aires, AR",
+      "position": "Ssr. PHP Developer en Global Task, LLC.",
+      "startDate": "2019-07-01",
+      "endDate": "2019-10-01",
+      "summary": "Construí app social interna para Trenes Argentinos con Laravel y Docker.",
+      "keywords": ["PHP", "Laravel", "PostgreSQL", "Redis"]
+    },
+    {
+      "name": "Thirstie",
+      "location": "New York, US",
+      "position": "Junior Python Developer en Thirstie",
+      "startDate": "2018-08-01",
+      "endDate": "2019-07-01",
+      "summary": "Microservicios de e-commerce para delivery de alcohol; CI con Jenkins, monitoreo con ELK.",
+      "keywords": ["Python", "Jenkins", "PostgreSQL", "Redis"]
+    },
+    {
+      "name": "Municipalidad Mar Chiquita",
+      "location": "Santa Clara del Mar, AR",
+      "position": "Junior PHP Developer en Municipalidad Mar Chiquita",
+      "startDate": "2016-01-01",
+      "endDate": "2018-08-01",
+      "summary": "Desarrollé sistemas internos y portales de e-commerce municipal (PHP y MySQL).",
+      "keywords": ["Docker", "PHP", "Apache", "MySQL", "Symfony"]
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "Node Experience",
+      "description": "Boilerplate de Node.js con Clean Architecture y DDD - 53 estrellas, 33 forks",
+      "keywords": ["Node.js", "TypeScript", "Clean Architecture", "DDD"],
+      "type": "open-source",
+      "url": "https://github.com/Murzbul/node-experience"
+    },
+    {
+      "name": "Nest Experience",
+      "description": "Kit inicial de NestJS + DDD + Clean Architecture - En desarrollo activo",
+      "keywords": ["NestJS", "PostgreSQL", "DDD", "TypeScript"],
+      "type": "open-source",
+      "url": "https://github.com/Murzbul/nest-experience"
+    },
+    {
+      "name": "Solid Experience",
+      "description": "Ejemplos de implementación de principios SOLID - 15 estrellas, 12 forks",
+      "keywords": ["SOLID", "Design Patterns", "Clean Code"],
+      "type": "open-source",
+      "url": "https://github.com/Murzbul/solid-experience"
+    }
+  ],
+
+  "education": [
+    {
+      "institution": "Universidad Siglo XXI",
+      "area": "Sistemas de Información",
+      "studyType": "Licenciatura en Informática",
+      "startDate": "2016",
+      "endDate": "2023",
+      "location": "Buenos Aires, AR"
+    },
+    {
+      "institution": "I.S.F.T Nº 151",
+      "area": "Sistemas de Información",
+      "studyType": "Analista de Sistemas",
+      "startDate": "2013",
+      "endDate": "2015",
+      "location": "Mar del Plata, AR"
+    },
+    {
+      "institution": "Universidad de Luján",
+      "area": "Sistemas de Información",
+      "studyType": "Licenciatura en Sistemas de Información",
+      "startDate": "2010",
+      "endDate": "2012",
+      "location": "Luján, AR"
+    }
+  ],
+
+  "skills": [
+    {
+      "name": "Cloud e Infraestructura",
+      "keywords": ["GCP", "Terraform", "Ansible", "DigitalOcean", "Vercel"]
+    },
+    {
+      "name": "Contenedores y Orquestación",
+      "keywords": ["Docker", "Kubernetes", "Helm", "ArgoCD"]
+    },
+    {
+      "name": "CI/CD y DevOps",
+      "keywords": ["GitHub Actions", "Jenkins", "GitOps", "Cloud Armor"]
+    },
+    {
+      "name": "Backend Development",
+      "keywords": ["Node.js", "NestJS", "Python", "PHP", "TypeScript"]
+    },
+    {
+      "name": "Bases de Datos y Caché",
+      "keywords": ["PostgreSQL", "MongoDB", "Redis", "MySQL"]
+    },
+    {
+      "name": "Arquitectura y Patrones",
+      "keywords": ["Clean Architecture", "DDD", "Microservices", "SOLID"]
+    },
+    {
+      "name": "Observabilidad y Monitoreo",
+      "keywords": ["New Relic", "ELK", "Prometheus", "Grafana"]
+    }
+  ],
+
+  "languages": [
+    {
+      "language": "Español",
+      "fluency": "Hablante nativo"
+    },
+    {
+      "language": "Inglés",
+      "fluency": "Competencia profesional (B1)"
+    }
+  ],
+
+  "interests": [
+    {
+      "name": "Producción musical",
+      "keywords": ["Guitarra", "Composición", "Video generado por IA"]
+    }
+  ],
+
+  "meta": {
+    "version": "v1.0.0",
+    "lastModified": "2025-01-23"
+  }
+}
